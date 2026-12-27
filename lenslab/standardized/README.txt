@@ -1,0 +1,1 @@
+WordPress: paste article.html into a Custom HTML block. Graphs and datasets use published GitHub Pages URLs, so no plugin or admin access is required. The GitHub Pages site provides the interactive unit selector.
