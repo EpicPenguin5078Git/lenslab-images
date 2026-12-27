@@ -1,0 +1,14 @@
+session,image,lens,adapter,focal_mm,aperture,median_mtf50_lpmm,valid_edges,status
+01_initial_comparison,DSC_0003,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,,7.790569620253164,682,measured
+05_soligor_200mm_T_mount,DSC_0001,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,4.5,18.661543,682,measured
+05_soligor_200mm_T_mount,DSC_0002,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,5.6,20.024246,681,measured
+05_soligor_200mm_T_mount,DSC_0003,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,8.0,21.431507500000002,680,measured
+05_soligor_200mm_T_mount,DSC_0004,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,11.0,21.7880065,684,measured
+05_soligor_200mm_T_mount,DSC_0005,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,16.0,21.351248,684,measured
+05_soligor_200mm_T_mount,DSC_0006,Soligor Telephoto 200mm f/4.5,Homemade T-mount to Nikon F adapter,200.0,22.0,20.6148935,132,measured
+06_soligor_200mm_Komura,DSC_0007,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,4.5,9.285086,684,measured
+06_soligor_200mm_Komura,DSC_0008,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,5.6,11.150559000000001,684,measured
+06_soligor_200mm_Komura,DSC_0009,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,8.0,6.813022,686,measured
+06_soligor_200mm_Komura,DSC_0010,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,11.0,6.546227,618,measured
+06_soligor_200mm_Komura,DSC_0011,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,16.0,,,missing
+06_soligor_200mm_Komura,DSC_0012,Soligor Telephoto 200mm f/4.5,Homemade Komura optical correction adapter,200.0,22.0,,,missing
