@@ -1,0 +1,17 @@
+session,image,lens,adapter,focal_mm,aperture,median_mtf50_lpmm,valid_edges,status
+01_initial_comparison,DSC_0002,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,,,9.613481012658227,684,measured
+04_sigma_70-300_aperture_sweep,DSC_0019,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,70.0,4.0,22.5896595,212,measured
+04_sigma_70-300_aperture_sweep,DSC_0020,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,70.0,5.6,21.874121000000002,490,measured
+04_sigma_70-300_aperture_sweep,DSC_0021,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,70.0,8.0,22.800103999999997,40,measured
+04_sigma_70-300_aperture_sweep,DSC_0022,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,70.0,11.0,22.728059000000002,44,measured
+04_sigma_70-300_aperture_sweep,DSC_0023,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,70.0,16.0,22.521679499999998,172,measured
+04_sigma_70-300_aperture_sweep,DSC_0024,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,135.0,4.5,17.316769,660,measured
+04_sigma_70-300_aperture_sweep,DSC_0025,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,135.0,5.6,18.656112999999998,658,measured
+04_sigma_70-300_aperture_sweep,DSC_0026,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,135.0,8.0,20.33355,654,measured
+04_sigma_70-300_aperture_sweep,DSC_0027,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,135.0,11.0,21.046981,657,measured
+04_sigma_70-300_aperture_sweep,DSC_0028,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,135.0,16.0,20.4851605,610,measured
+04_sigma_70-300_aperture_sweep,DSC_0029,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,220.0,5.3,13.874085,683,measured
+04_sigma_70-300_aperture_sweep,DSC_0030,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,220.0,5.6,12.513553,684,measured
+04_sigma_70-300_aperture_sweep,DSC_0031,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,220.0,8.0,16.3045945,682,measured
+04_sigma_70-300_aperture_sweep,DSC_0032,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,220.0,11.0,19.16011,684,measured
+04_sigma_70-300_aperture_sweep,DSC_0033,Sigma 70–300mm D f/4–5.6 non-APO,Native Nikon F,220.0,16.0,19.896395499999997,488,measured
