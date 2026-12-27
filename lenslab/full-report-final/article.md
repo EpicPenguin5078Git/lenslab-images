@@ -12,6 +12,7 @@ Nikon D100, 7.9 µm pixel pitch. Oversampling ≥4.0; edge length ≥25.0 px. MT
 - 04_sigma_70-300_aperture_sweep: lighting not recorded; RAW processing not recorded; distance not recorded.
 - 05_soligor_200mm_T_mount: lighting not recorded; RAW processing not recorded; distance not recorded.
 - 06_soligor_200mm_Komura: lighting not recorded; RAW processing not recorded; distance not recorded.
+- sigma28-80_new_focal_lengths_2026-12-27: lighting not recorded; RAW processing not recorded; distance not recorded.
 
 ## Graphs
 
@@ -78,10 +79,34 @@ Nikon D100, 7.9 µm pixel pitch. Oversampling ≥4.0; edge length ≥25.0 px. MT
 | 06_soligor_200mm_Komura | DSC_0010 | Soligor Telephoto 200mm f/4.5 | Homemade Komura optical correction adapter | 200.0 | 11.0 | 6.55 | 618 |
 | 06_soligor_200mm_Komura | DSC_0011 | Soligor Telephoto 200mm f/4.5 | Homemade Komura optical correction adapter | 200.0 | 16.0 |  |  |
 | 06_soligor_200mm_Komura | DSC_0012 | Soligor Telephoto 200mm f/4.5 | Homemade Komura optical correction adapter | 200.0 | 22.0 |  |  |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0001 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 3.5 | 17.6 | 682 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0002 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 4.0 | 18.45 | 682 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0003 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 5.6 | 22.16 | 682 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0004 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 8.0 | 22.49 | 678 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0005 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 11.0 | 21.76 | 675 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0006 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 16.0 | 19.16 | 674 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0007 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 28.0 | 22.0 | 18.33 | 675 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0008 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 35.0 | 4.0 | 19.6 | 680 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0009 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 35.0 | 5.6 | 23.0 | 679 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0010 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 35.0 | 8.0 | 23.16 | 683 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0011 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 35.0 | 11.0 | 22.47 | 683 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0012 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 35.0 | 16.0 | 20.28 | 683 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0013 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 68.0 | 5.6 | 12.23 | 667 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0014 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 68.0 | 8.0 | 22.51 | 677 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0015 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 68.0 | 11.0 | 23.03 | 678 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0016 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 68.0 | 16.0 | 22.37 | 670 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0017 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 80.0 | 5.6 | 15.62 | 623 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0018 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 80.0 | 8.0 | 24.59 | 615 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0019 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 80.0 | 11.0 | 24.43 | 611 |
+| sigma28-80_new_focal_lengths_2026-12-27 | DSC_0020 | Sigma 28–80mm f/3.5–5.6 II Macro Aspherical | Native Nikon F | 80.0 | 16.0 | 22.78 | 603 |
 
 ## Best measured apertures
 
+- Sigma 28–80mm f/3.5–5.6 II Macro Aspherical, Native Nikon F, 28.0 mm: f/8.0, 22.5 lp/mm.
+- Sigma 28–80mm f/3.5–5.6 II Macro Aspherical, Native Nikon F, 35.0 mm: f/8.0, 23.2 lp/mm.
 - Sigma 28–80mm f/3.5–5.6 II Macro Aspherical, Native Nikon F, 50.0 mm: f/6.3, 23.9 lp/mm.
+- Sigma 28–80mm f/3.5–5.6 II Macro Aspherical, Native Nikon F, 68.0 mm: f/11.0, 23.0 lp/mm.
+- Sigma 28–80mm f/3.5–5.6 II Macro Aspherical, Native Nikon F, 80.0 mm: f/8.0, 24.6 lp/mm.
 - Sigma 70–300mm D f/4–5.6 non-APO, Native Nikon F, 135.0 mm: f/11.0, 21.0 lp/mm.
 - Sigma 70–300mm D f/4–5.6 non-APO, Native Nikon F, 220.0 mm: f/16.0, 19.9 lp/mm.
 - Sigma 70–300mm D f/4–5.6 non-APO, Native Nikon F, 70.0 mm: f/4.0, 22.6 lp/mm.
@@ -110,6 +135,14 @@ Nikon D100, 7.9 µm pixel pitch. Oversampling ≥4.0; edge length ≥25.0 px. MT
 ![Original MTF Mapper 2D map: 05_soligor_200mm_T_mount DSC_0001](05_soligor_200mm_T_mount_DSC_0001_grid2d.png)
 ![Annotated test image: 06_soligor_200mm_Komura DSC_0007](06_soligor_200mm_Komura_DSC_0007_annotated.jpg)
 ![Original MTF Mapper 2D map: 06_soligor_200mm_Komura DSC_0007](06_soligor_200mm_Komura_DSC_0007_grid2d.png)
+![Annotated test image: sigma28-80_new_focal_lengths_2026-12-27 DSC_0001](sigma28-80_new_focal_lengths_2026-12-27_DSC_0001_annotated.jpg)
+![Original MTF Mapper 2D map: sigma28-80_new_focal_lengths_2026-12-27 DSC_0001](sigma28-80_new_focal_lengths_2026-12-27_DSC_0001_grid2d.png)
+![Annotated test image: sigma28-80_new_focal_lengths_2026-12-27 DSC_0008](sigma28-80_new_focal_lengths_2026-12-27_DSC_0008_annotated.jpg)
+![Original MTF Mapper 2D map: sigma28-80_new_focal_lengths_2026-12-27 DSC_0008](sigma28-80_new_focal_lengths_2026-12-27_DSC_0008_grid2d.png)
+![Annotated test image: sigma28-80_new_focal_lengths_2026-12-27 DSC_0013](sigma28-80_new_focal_lengths_2026-12-27_DSC_0013_annotated.jpg)
+![Original MTF Mapper 2D map: sigma28-80_new_focal_lengths_2026-12-27 DSC_0013](sigma28-80_new_focal_lengths_2026-12-27_DSC_0013_grid2d.png)
+![Annotated test image: sigma28-80_new_focal_lengths_2026-12-27 DSC_0017](sigma28-80_new_focal_lengths_2026-12-27_DSC_0017_annotated.jpg)
+![Original MTF Mapper 2D map: sigma28-80_new_focal_lengths_2026-12-27 DSC_0017](sigma28-80_new_focal_lengths_2026-12-27_DSC_0017_grid2d.png)
 
 ## Limitations
 
